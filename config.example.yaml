@@ -1,0 +1,24 @@
+llm:
+  chat_base_url: "http://localhost:8001/v1"
+  chat_model: "your-chat-model"
+  embedding_base_url: "http://localhost:8002/v1"
+  embedding_model: "your-embedding-model"
+  embedding_dimension: 1024
+
+qdrant:
+  url: "http://localhost:6333"
+  collection: "planning_rag_objects"
+
+rag:
+  child_chunk_size: 800
+  child_chunk_overlap: 120
+  parent_chunk_max_chars: 3000
+  retrieval_top_k: 50
+  final_top_k: 6
+  enable_rerank: true
+
+pdf:
+  remove_headers_footers: true
+  detect_headings: true
+  extract_tables: true
+  extract_figures: true
